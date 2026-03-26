@@ -112,7 +112,7 @@ export default function LandingPage() {
           name: "Marcel",
           handle: "@MarcelD",
           testimonial: "Altijd een strak kapsel. Je merkt dat ze echt verstand hebben van het vak.",
-          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=1",
           imageAlt: "Customer Marcel",
         },
         {
@@ -120,7 +120,7 @@ export default function LandingPage() {
           name: "Mark",
           handle: "@MarkS",
           testimonial: "Ze nemen de tijd en zorgen dat je er perfect uitziet. Mijn vaste kapper.",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=1",
           imageAlt: "Customer Mark",
         },
         {
@@ -144,7 +144,7 @@ export default function LandingPage() {
           name: "Jan de Vries",
           handle: "@JanDeVries",
           testimonial: "Kom al jaren hier, de kwaliteit is altijd top en de sfeer is relaxed.",
-          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=2",
           imageAlt: "Customer Jan de Vries",
         },
         {
@@ -152,7 +152,7 @@ export default function LandingPage() {
           name: "Pim Bakker",
           handle: "@PimB",
           testimonial: "Mijn fade zit altijd perfect en de jongens zijn supervriendelijk.",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=2",
           imageAlt: "Customer Pim Bakker",
         },
       ]}
