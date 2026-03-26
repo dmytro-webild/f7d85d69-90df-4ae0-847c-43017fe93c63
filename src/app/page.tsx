@@ -10,7 +10,7 @@ import MediaAbout from '@/components/sections/about/MediaAbout';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import { Facebook, Instagram } from "lucide-react";
+import { CalendarDays, Facebook, Instagram } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -31,30 +31,18 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Diensten",
-          id: "services",
-        },
+          name: "Diensten",          id: "services"},
         {
-          name: "Waarom wij",
-          id: "why-us",
-        },
+          name: "Waarom wij",          id: "why-us"},
         {
-          name: "Reviews",
-          id: "testimonials",
-        },
+          name: "Reviews",          id: "testimonials"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       button={{
-        text: "Maak afspraak",
-        href: "#contact",
-      }}
+        text: "Maak afspraak",        href: "#contact"}}
       brandName="Kapsalon Babylon"
     />
   </div>
@@ -62,37 +50,24 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboard
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Strak geknipt. Perfecte fade. Altijd verzorgd."
       description="Dé barber van Drachten waar vakmanschap en gastvrijheid samenkomen."
       buttons={[
         {
-          text: "Maak afspraak",
-          href: "#contact",
-        },
+          text: "Maak afspraak",          href: "#contact"},
         {
-          text: "Loop direct binnen",
-          href: "#contact",
-        },
+          text: "Loop direct binnen",          href: "#contact"},
       ]}
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",
-          alt: "Marcel",
-        },
+          src: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",          alt: "Marcel"},
         {
-          src: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",
-          alt: "Mark",
-        },
+          src: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",          alt: "Mark"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-female-with-pinkish-hair-posing_344912-846.jpg",
-          alt: "Tim",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-female-with-pinkish-hair-posing_344912-846.jpg",          alt: "Tim"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-with-skeptic-smile_141793-54688.jpg",
-          alt: "Hiddo",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-with-skeptic-smile_141793-54688.jpg",          alt: "Hiddo"},
       ]}
       avatarText="⭐⭐⭐⭐⭐ “Altijd strak resultaat en top service” – klanten uit Drachten"
       imageSrc="http://img.b2bpic.net/free-photo/young-man-barber-shop-after-getting-haircut_23-2149186527.jpg"
@@ -108,53 +83,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          name: "Marcel",
-          handle: "@MarcelD",
-          testimonial: "Altijd een strak kapsel. Je merkt dat ze echt verstand hebben van het vak.",
-          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=1",
-          imageAlt: "Customer Marcel",
-        },
+          id: "1",          name: "Marcel",          handle: "@MarcelD",          testimonial: "Altijd een strak kapsel. Je merkt dat ze echt verstand hebben van het vak.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",          imageAlt: "Customer Marcel"},
         {
-          id: "2",
-          name: "Mark",
-          handle: "@MarkS",
-          testimonial: "Ze nemen de tijd en zorgen dat je er perfect uitziet. Mijn vaste kapper.",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=1",
-          imageAlt: "Customer Mark",
-        },
+          id: "2",          name: "Mark",          handle: "@MarkS",          testimonial: "Ze nemen de tijd en zorgen dat je er perfect uitziet. Mijn vaste kapper.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",          imageAlt: "Customer Mark"},
         {
-          id: "3",
-          name: "Tim",
-          handle: "@TimV",
-          testimonial: "Vriendelijke gasten en altijd een goed resultaat. Aanrader.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-female-with-pinkish-hair-posing_344912-846.jpg",
-          imageAlt: "Customer Tim",
-        },
+          id: "3",          name: "Tim",          handle: "@TimV",          testimonial: "Vriendelijke gasten en altijd een goed resultaat. Aanrader.",          imageSrc: "http://img.b2bpic.net/free-photo/young-female-with-pinkish-hair-posing_344912-846.jpg",          imageAlt: "Customer Tim"},
         {
-          id: "4",
-          name: "Hiddo",
-          handle: "@HiddoL",
-          testimonial: "Baard weer perfect strak. Tot in detail verzorgd.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-with-skeptic-smile_141793-54688.jpg",
-          imageAlt: "Customer Hiddo",
-        },
+          id: "4",          name: "Hiddo",          handle: "@HiddoL",          testimonial: "Baard weer perfect strak. Tot in detail verzorgd.",          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-with-skeptic-smile_141793-54688.jpg",          imageAlt: "Customer Hiddo"},
         {
-          id: "5",
-          name: "Jan de Vries",
-          handle: "@JanDeVries",
-          testimonial: "Kom al jaren hier, de kwaliteit is altijd top en de sfeer is relaxed.",
-          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=2",
-          imageAlt: "Customer Jan de Vries",
-        },
+          id: "5",          name: "Jan de Vries",          handle: "@JanDeVries",          testimonial: "Kom al jaren hier, de kwaliteit is altijd top en de sfeer is relaxed.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",          imageAlt: "Customer Jan de Vries"},
         {
-          id: "6",
-          name: "Pim Bakker",
-          handle: "@PimB",
-          testimonial: "Mijn fade zit altijd perfect en de jongens zijn supervriendelijk.",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=2",
-          imageAlt: "Customer Pim Bakker",
-        },
+          id: "6",          name: "Pim Bakker",          handle: "@PimB",          testimonial: "Mijn fade zit altijd perfect en de jongens zijn supervriendelijk.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",          imageAlt: "Customer Pim Bakker"},
       ]}
       title="Klanten blijven terugkomen. Niet zonder reden."
       description="Meer dan alleen knippen — een ervaring."
@@ -169,33 +108,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",
-          name: "Heren knippen",
-          price: "Vanaf €XX",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-selfcare-products_23-2149313018.jpg",
-          imageAlt: "Strakke coupe, perfect afgewerkt",
-        },
+          id: "1",          name: "Heren knippen",          price: "Vanaf €XX",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-selfcare-products_23-2149313018.jpg",          imageAlt: "Strakke coupe, perfect afgewerkt"},
         {
-          id: "2",
-          name: "Baard trimmen",
-          price: "Vanaf €XX",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-selfcare-products_23-2149313012.jpg",
-          imageAlt: "Contours, lijnen en verzorging",
-        },
+          id: "2",          name: "Baard trimmen",          price: "Vanaf €XX",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-man-selfcare-products_23-2149313012.jpg",          imageAlt: "Contours, lijnen en verzorging"},
         {
-          id: "3",
-          name: "Fade specialist",
-          price: "Vanaf €XX",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-grooming-machine-close-up_23-2149141751.jpg",
-          imageAlt: "Skin fades & overgangen tot in detail",
-        },
+          id: "3",          name: "Fade specialist",          price: "Vanaf €XX",          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-grooming-machine-close-up_23-2149141751.jpg",          imageAlt: "Skin fades & overgangen tot in detail"},
         {
-          id: "4",
-          name: "Kinderen knippen",
-          price: "Transparante prijzen",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-professional-hairdresser-woman-apron-holding-scissors-surprised_141793-37638.jpg",
-          imageAlt: "Snel, netjes en geduldig",
-        },
+          id: "4",          name: "Kinderen knippen",          price: "Transparante prijzen",          imageSrc: "http://img.b2bpic.net/free-photo/young-professional-hairdresser-woman-apron-holding-scissors-surprised_141793-37638.jpg",          imageAlt: "Snel, netjes en geduldig"},
       ]}
       title="Onze behandelingen"
       description="Duidelijke prijsvermelding zonder verrassingen."
@@ -209,41 +128,22 @@ export default function LandingPage() {
       features={[
         {
           id: 1,
-          tag: "Vakmanschap",
-          title: "Altijd strak resultaat",
-          subtitle: "Kwaliteit boven alles.",
-          description: "Onze barbiers zijn gespecialiseerd in de nieuwste technieken en zorgen altijd voor een perfecte finish.",
-        },
+          tag: "Vakmanschap",          title: "Altijd strak resultaat",          subtitle: "Kwaliteit boven alles.",          description: "Onze barbiers zijn gespecialiseerd in de nieuwste technieken en zorgen altijd voor een perfecte finish."},
         {
           id: 2,
-          tag: "Expertise",
-          title: "Ervaren barbiers",
-          subtitle: "Jarenlange ervaring.",
-          description: "Ons team bestaat uit gepassioneerde professionals met jarenlange ervaring in het vak.",
-        },
+          tag: "Expertise",          title: "Ervaren barbiers",          subtitle: "Jarenlange ervaring.",          description: "Ons team bestaat uit gepassioneerde professionals met jarenlange ervaring in het vak."},
         {
           id: 3,
-          tag: "Efficiëntie",
-          title: "Geen haast, wel efficiënt",
-          subtitle: "Uw tijd is kostbaar.",
-          description: "Wij nemen de tijd voor u, maar werken efficiënt zodat u snel weer verder kunt.",
-        },
+          tag: "Efficiëntie",          title: "Geen haast, wel efficiënt",          subtitle: "Uw tijd is kostbaar.",          description: "Wij nemen de tijd voor u, maar werken efficiënt zodat u snel weer verder kunt."},
         {
           id: 4,
-          tag: "Comfort",
-          title: "Relaxte sfeer + koffie",
-          subtitle: "Even ontspannen.",
-          description: "Geniet van een moment rust in onze comfortabele lounge met een verse kop koffie.",
-        },
+          tag: "Comfort",          title: "Relaxte sfeer + koffie",          subtitle: "Even ontspannen.",          description: "Geniet van een moment rust in onze comfortabele lounge met een verse kop koffie."},
         {
           id: 5,
-          tag: "Flexibiliteit",
-          title: "Vaak direct plek",
-          subtitle: "Walk-ins welkom.",
-          description: "Geen afspraak? Geen probleem! Vaak is er direct plek, kom gerust binnen.",
-        },
+          tag: "Flexibiliteit",          title: "Vaak direct plek",          subtitle: "Walk-ins welkom.",          description: "Geen afspraak? Geen probleem! Vaak is er direct plek, kom gerust binnen."},
       ]}
       title="Waarom Babylon?"
+      description="Ontdek de voordelen van een bezoek aan Kapsalon Babylon."
     />
   </div>
 
@@ -263,27 +163,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "adres",
-          title: "Ons adres",
-          content: "Drachten (specifiek adres hier invullen)",
-        },
+          id: "adres",          title: "Ons adres",          content: "Drachten (specifiek adres hier invullen)"},
         {
-          id: "openingstijden",
-          title: "Openingstijden",
-          content: "Maandag – Zaterdag: (specifieke tijden invullen)\nZondag: gesloten",
-        },
+          id: "openingstijden",          title: "Openingstijden",          content: "Maandag – Zaterdag: (specifieke tijden invullen)\nZondag: gesloten"},
         {
-          id: "contact",
-          title: "Contact opnemen",
-          content: "Telefoonnummer: (invullen)\nWhatsApp: (knop of nummer hier)\nE-mail: (invullen)",
-        },
+          id: "contact",          title: "Contact opnemen",          content: "Telefoonnummer: (invullen)\nWhatsApp: (knop of nummer hier)\nE-mail: (invullen)"},
       ]}
       ctaTitle="Klaar voor een frisse look?"
       ctaDescription="Loop binnen of plan direct je afspraak."
       ctaButton={{
-        text: "Maak afspraak",
-        href: "#",
-      }}
+        text: "Maak afspraak",        href: "#"}}
       ctaIcon={CalendarDays}
     />
   </div>
@@ -295,14 +184,10 @@ export default function LandingPage() {
       socialLinks={[
         {
           icon: Facebook,
-          href: "https://facebook.com/kapsalonbabylon",
-          ariaLabel: "Facebook",
-        },
+          href: "https://facebook.com/kapsalonbabylon",          ariaLabel: "Facebook"},
         {
           icon: Instagram,
-          href: "https://instagram.com/kapsalonbabylon",
-          ariaLabel: "Instagram",
-        },
+          href: "https://instagram.com/kapsalonbabylon",          ariaLabel: "Instagram"},
       ]}
     />
   </div>
