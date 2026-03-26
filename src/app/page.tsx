@@ -83,17 +83,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Marcel",          handle: "@MarcelD",          testimonial: "Altijd een strak kapsel. Je merkt dat ze echt verstand hebben van het vak.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",          imageAlt: "Customer Marcel"},
+          id: "1",          name: "Marcel",          handle: "@MarcelD",          testimonial: "Altijd een strak kapsel. Je merkt dat ze echt verstand hebben van het vak.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=1",          imageAlt: "Customer Marcel"},
         {
-          id: "2",          name: "Mark",          handle: "@MarkS",          testimonial: "Ze nemen de tijd en zorgen dat je er perfect uitziet. Mijn vaste kapper.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",          imageAlt: "Customer Mark"},
+          id: "2",          name: "Mark",          handle: "@MarkS",          testimonial: "Ze nemen de tijd en zorgen dat je er perfect uitziet. Mijn vaste kapper.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=1",          imageAlt: "Customer Mark"},
         {
           id: "3",          name: "Tim",          handle: "@TimV",          testimonial: "Vriendelijke gasten en altijd een goed resultaat. Aanrader.",          imageSrc: "http://img.b2bpic.net/free-photo/young-female-with-pinkish-hair-posing_344912-846.jpg",          imageAlt: "Customer Tim"},
         {
           id: "4",          name: "Hiddo",          handle: "@HiddoL",          testimonial: "Baard weer perfect strak. Tot in detail verzorgd.",          imageSrc: "http://img.b2bpic.net/free-photo/young-handsome-man-beige-turtleneck-with-skeptic-smile_141793-54688.jpg",          imageAlt: "Customer Hiddo"},
         {
-          id: "5",          name: "Jan de Vries",          handle: "@JanDeVries",          testimonial: "Kom al jaren hier, de kwaliteit is altijd top en de sfeer is relaxed.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg",          imageAlt: "Customer Jan de Vries"},
+          id: "5",          name: "Jan de Vries",          handle: "@JanDeVries",          testimonial: "Kom al jaren hier, de kwaliteit is altijd top en de sfeer is relaxed.",          imageSrc: "http://img.b2bpic.net/free-photo/brutal-athletic-male-vogue-model-dressed-white-shirt-grey-background_613910-9882.jpg?_wi=2",          imageAlt: "Customer Jan de Vries"},
         {
-          id: "6",          name: "Pim Bakker",          handle: "@PimB",          testimonial: "Mijn fade zit altijd perfect en de jongens zijn supervriendelijk.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",          imageAlt: "Customer Pim Bakker"},
+          id: "6",          name: "Pim Bakker",          handle: "@PimB",          testimonial: "Mijn fade zit altijd perfect en de jongens zijn supervriendelijk.",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg?_wi=2",          imageAlt: "Customer Pim Bakker"},
       ]}
       title="Klanten blijven terugkomen. Niet zonder reden."
       description="Meer dan alleen knippen — een ervaring."
